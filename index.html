@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Mobile App Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass">
+        <div class="container nav-container">
+            <a href="#" class="logo">Dev<span class="highlight">Portfolio</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#apps">Apps</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#" class="btn btn-glow">Download Resume</a>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <h1>Hi, I’m <span class="gradient-text">[Your Name]</span> <br> Mobile App Developer</h1>
+                <p class="subtitle">I build fast, modern, and user-friendly mobile apps using React Native and modern
+                    technologies.</p>
+                <div class="hero-buttons">
+                    <a href="#apps" class="btn btn-primary">View My Apps</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-google-play"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in-up delay-200">
+                <div class="profile-glow-ring">
+                    <div class="profile-image-placeholder">
+                        <i class="fas fa-user-astronaut"></i>
+                    </div>
+                </div>
+                <!-- Floating Elements simulated with CSS/Icons -->
+                <div class="floating-icon icon-react"><i class="fab fa-react"></i></div>
+                <div class="floating-icon icon-android"><i class="fab fa-android"></i></div>
+                <div class="floating-icon icon-apple"><i class="fab fa-apple"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Apps Section -->
+    <section id="apps" class="apps-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Featured <span class="highlight">Apps</span></h2>
+            <div class="apps-grid">
+                <!-- App Card 1 -->
+                <div class="app-card glass fade-in-up delay-100">
+                    <div class="app-mockup">
+                        <div class="mockup-placeholder">App Screenshot 1</div>
+                    </div>
+                    <div class="app-info">
+                        <h3>Crypto Tracker details</h3>
+                        <p>Real-time cryptocurrency tracking app with nice charts.</p>
+                        <div class="tech-tags">
+                            <span>React Native</span>
+                            <span>Redux</span>
+                            <span>API</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn btn-sm btn-primary">Live Preview</a>
+                            <a href="#" class="btn btn-sm btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App Card 2 -->
+                <div class="app-card glass fade-in-up delay-200">
+                    <div class="app-mockup">
+                        <div class="mockup-placeholder">App Screenshot 2</div>
+                    </div>
+                    <div class="app-info">
+                        <h3>Fitness Coach</h3>
+                        <p>Workout planner and tracker with customized routines.</p>
+                        <div class="tech-tags">
+                            <span>Expo</span>
+                            <span>Firebase</span>
+                            <span>TypeScript</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn btn-sm btn-primary">Live Preview</a>
+                            <a href="#" class="btn btn-sm btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- App Card 3 -->
+                <div class="app-card glass fade-in-up delay-300">
+                    <div class="app-mockup">
+                        <div class="mockup-placeholder">App Screenshot 3</div>
+                    </div>
+                    <div class="app-info">
+                        <h3>Social Connect</h3>
+                        <p>A modern social media app for connecting developers.</p>
+                        <div class="tech-tags">
+                            <span>React Native</span>
+                            <span>Node.js</span>
+                            <span>Socket.io</span>
+                        </div>
+                        <div class="app-actions">
+                            <a href="#" class="btn btn-sm btn-primary">Live Preview</a>
+                            <a href="#" class="btn btn-sm btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">My <span class="highlight">Skills</span></h2>
+            <div class="skills-grid">
+                <!-- Category 1 -->
+                <div class="skill-category glass fade-in-up delay-100">
+                    <h3><i class="fas fa-mobile-alt"></i> Mobile Development</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><i class="fab fa-react"></i> React Native</div>
+                        <div class="skill-tag"><i class="fas fa-cube"></i> Expo</div>
+                        <div class="skill-tag"><i class="fab fa-android"></i> Android</div>
+                        <div class="skill-tag"><i class="fab fa-apple"></i> iOS</div>
+                    </div>
+                </div>
+                <!-- Category 2 -->
+                <div class="skill-category glass fade-in-up delay-200">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><i class="fab fa-js"></i> JavaScript</div>
+                        <div class="skill-tag"><i class="fab fa-react"></i> React.js</div>
+                        <div class="skill-tag"><i class="fas fa-file-code"></i> TypeScript</div>
+                        <div class="skill-tag"><i class="fas fa-paint-brush"></i> UI/UX</div>
+                    </div>
+                </div>
+                <!-- Category 3 -->
+                <div class="skill-category glass fade-in-up delay-300">
+                    <h3><i class="fas fa-server"></i> Backend & Cloud</h3>
+                    <div class="skill-tags">
+                        <div class="skill-tag"><i class="fas fa-fire"></i> Firebase</div>
+                        <div class="skill-tag"><i class="fab fa-node"></i> Node.js</div>
+                        <div class="skill-tag"><i class="fas fa-database"></i> MongoDB</div>
+                        <div class="skill-tag"><i class="fas fa-cloud"></i> REST APIs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content glass fade-in-up">
+                <div class="about-text">
+                    <h2 class="section-title">About <span class="highlight">Me</span></h2>
+                    <p>
+                        I'm a passionate Mobile App Developer dedicated to building high-quality, performant
+                        applications.
+                        With a focus on React Native and the Expo ecosystem, I turn ideas into reality.
+                        I love solving real-world problems through code and am constantly learning new technologies to
+                        stay ahead in the fast-paced tech world.
+                    </p>
+                    <p>
+                        When I'm not coding, you can find me exploring new design trends, contributing to open source,
+                        or gaming.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <!-- Replace with real image -->
+                        <i class="fas fa-user-circle user-icon-large"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Process -->
+    <section id="process" class="process-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">My <span class="highlight">Process</span></h2>
+            <div class="process-timeline">
+                <div class="process-step fade-in-up delay-100">
+                    <div class="step-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Idea</h3>
+                </div>
+                <div class="connector fade-in-up delay-150"></div>
+                <div class="process-step fade-in-up delay-200">
+                    <div class="step-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Design</h3>
+                </div>
+                <div class="connector fade-in-up delay-250"></div>
+                <div class="process-step fade-in-up delay-300">
+                    <div class="step-icon"><i class="fas fa-code"></i></div>
+                    <h3>Develop</h3>
+                </div>
+                <div class="connector fade-in-up delay-350"></div>
+                <div class="process-step fade-in-up delay-400">
+                    <div class="step-icon"><i class="fas fa-vial"></i></div>
+                    <h3>Test</h3>
+                </div>
+                <div class="connector fade-in-up delay-450"></div>
+                <div class="process-step fade-in-up delay-500">
+                    <div class="step-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Launch</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title fade-in-up">Get In <span class="highlight">Touch</span></h2>
+            <div class="contact-wrapper glass fade-in-up">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-envelope"></i> your.email@example.com</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                    <p><i class="fas fa-map-marker-alt"></i> City, Country</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 [Your Name]. All rights reserved.</p>
+            <p>Designed with <i class="fas fa-heart" style="color: var(--pink);"></i> and <i class="fas fa-code"
+                    style="color: var(--cyan);"></i></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
